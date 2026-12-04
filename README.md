@@ -1,10 +1,8 @@
-# tablero-rolap-wwimporters
-
 # 📊 Analítica de Inventarios: Entendimiento, ETL y Tablero ROLAP — Wide World Importers
 
-Proyecto académico desarrollado en la Maestría en Inteligencia Analítica de Datos (MIAD - Universidad de los Andes), que abarca el ciclo completo de ingeniería y analítica de datos para el seguimiento de inventarios de **Wide World Importers**.
+Proyecto académico desarrollado en la Maestría en Inteligencia Analítica para la Toma de Decisiones (MIAD - Universidad de los Andes), que abarca el ciclo completo de ingeniería y analítica de datos para el seguimiento de inventarios de **Wide World Importers**.
 
-🔗 **[Abrir Tablero Interactivo en Looker Studio]((https://datastudio.google.com/s/ogMYfIbOyTY))**
+🔗 **[Abrir Tablero Interactivo en Looker Studio]([TU_LINK_DE_LOOKER_STUDIO](https://datastudio.google.com/s/ogMYfIbOyTY))**
 
 ---
 
