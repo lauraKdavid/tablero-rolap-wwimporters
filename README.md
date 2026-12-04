@@ -2,7 +2,7 @@
 
 Proyecto académico desarrollado en la Maestría en Inteligencia Analítica para la Toma de Decisiones (MIAD - Universidad de los Andes), que abarca el ciclo completo de ingeniería y analítica de datos para el seguimiento de inventarios de **Wide World Importers**.
 
-🔗 **[Abrir Tablero Interactivo en Looker Studio]([TU_LINK_DE_LOOKER_STUDIO](https://datastudio.google.com/s/ogMYfIbOyTY))**
+🔗 **[Abrir Tablero Interactivo en Looker Studio]((https://datastudio.google.com/s/ogMYfIbOyTY))**
 
 ---
 
@@ -25,7 +25,7 @@ Exploración y perfilamiento de las tablas operativas de origen para validar gra
 ---
 
 ## 3. Tablero de Control Ejecutivo
-🔗 **[Explorar Tablero en Vivo en Looker Studio](TU_LINK_DE_LOOKER_STUDIO)**
+🔗 **[Explorar Tablero en Vivo en Looker Studio](https://datastudio.google.com/reporting/0e173602-1eca-4fcf-ae40-87e549dd4a8c/page/pUhDG?s=ogMYfIbOyTY))**
 
 ![Vista del Tablero Wide World Importers](./04.Tablero_Importers_pantalla.png)
 
